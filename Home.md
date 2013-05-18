@@ -2,7 +2,7 @@ In this Wiki information on the design and usage of LearnLib is collected.
 
 
 ### Design Decisions
-* [Structure of LearnLib interfaces]()
+* [[Structure of LearnLib interfaces]]
 
 
 ### Central Concepts
