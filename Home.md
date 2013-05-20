@@ -8,3 +8,4 @@ In this Wiki information on the design and usage of LearnLib is collected.
 
 ### Important use cases
 * [Dealing with wildcards in Java generics](Dealing with wildcards)
+
