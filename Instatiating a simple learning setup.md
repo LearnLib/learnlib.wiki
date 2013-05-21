@@ -2,9 +2,8 @@ On this page the creating of a simple learning setup will be discussed. Although
 
 For LearnLib to start learning, a target system (System Under Learning, SUL) is needed. Usually this will be an actual system for which behavioral traits are to be collected. For the sake of simplicity and reproducibility this example will consider a preexisting automaton model. The ExampleCoffeeMachine class provides a method that returns an automaton representation of a simulated coffee machine. Using this automaton model the alphabet to be considered can be retrieved and both membership oracles and equivalence oracles can be instantiated:
 
+```java
 
-```
-#!java
 
 		FastMealy<Symbol, String> fm = ExampleCoffeeMachine.constructMachine();
 		Alphabet<Symbol> alphabet = fm.getInputAlphabet();
@@ -20,8 +19,7 @@ The SimulatorOracle and SimulatorEQOracle classes will generate responses in acc
 With the alphabet known and the various oracles being instantiated, the learning algorithm itself can be created:
 
 
-```
-#!java
+```java
 
 		MealyDHC<Symbol, String> learner = new MealyDHC<>(alphabet, cache);
 
@@ -39,8 +37,7 @@ Now things are set up for learning. This is an iterative process, involving foll
 This whole procedure can be implemented as follows:
 
 
-```
-#!java
+```java
 		DefaultQuery<Symbol, Word<String>> counterexample = null;
 		do {
 			if (counterexample == null) {
@@ -63,8 +60,7 @@ The do-while loop will be executed as long as counterexamples are discovered by 
 
 The whole example in one piece:
 
-```
-#!java
+```java
 
 		FastMealy<Symbol, String> fm = ExampleCoffeeMachine.constructMachine();
 		Alphabet<Symbol> alphabet = fm.getInputAlphabet();
