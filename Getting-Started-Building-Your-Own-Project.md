@@ -62,7 +62,7 @@ learnlibVersion: 0.9-SNAPSHOT
 [INFO] Parameter: artifactId, Value: my-project
 [INFO] project created from Archetype in dir: .../my-projectt
 ```
-The directory specified in the last line (which is the subdirectory named as the `artifactId` of the current working directory) will then contain your new Maven project. The [NetBeans](http://netbeans.org) and [IntelliJ IDEA](http://www.jetbrains.com/idea/) IDEs natively support Maven projects in their recent version. For [Eclipse](http://eclipse.org), a Maven plugin is available. Alternatively, you can generate an Eclipse project from your Maven project by running
+The directory specified in the last line (which is the subdirectory named as the `artifactId` of the current working directory) will then contain your new Maven project. The [NetBeans](http://netbeans.org) and [IntelliJ IDEA](http://www.jetbrains.com/idea/) IDEs natively support Maven projects in their more recent versions. For [Eclipse](http://eclipse.org), a Maven plugin is available. Alternatively, you can generate an Eclipse project from your Maven project by running
 ```
 mvn eclipse:eclipse
 ```
@@ -80,3 +80,12 @@ mvn archetype:generate \
     -Dversion=1.0-SNAPSHOT \    # optional
     -DlearnlibVersion=0.9-SNAPSHOT    # optional
 ```
+
+### Available Archetypes ###
+The above examples made use of the `typical` archetype, but also other archetypes are available:
+* `core`: A minimal setup, consisting only of `learnlib-core` plus its (transitive) dependencies.
+* `typical`: A typical setup, comprising various components which are typically used for automata learning applications, such as a learning algorithm (`lstar-generic`), a cache filter, basic equivalence tests etc.
+* `complete`: A setup containing *all* LearnLib modules as dependencies.
+
+### Using Archetypes on Existing Projects ###
+The archetype plugin can not only be used to create new Maven projects, but also to extend existing Maven projects. When run from within an existing project's directory, the above `mvn` command will modify the project files, adding all the currently missing information that would be present in a newly created Maven project.
