@@ -31,7 +31,7 @@ mvn release:clean release:prepare
 ```
 You will be prompted for:
 - the release version (just hit enter)
-- the SCM tag: this has to be changed from the default `learnlib-parent-1.2.3` to `learnlib-x.y.z`
+- the SCM tag: this has to be changed from the default `learnlib-parent-1.2.3` to `learnlib-1.2.3`
 - the next development version: this is a SNAPSHOT version, either `1.2.4-SNAPSHOT`, `1.3.0-SNAPSHOT` or `2.0.0-SNAPSHOT`, depending on whether this is a bugfix, minor or major development iteration
 - your GPG passphrase
 
