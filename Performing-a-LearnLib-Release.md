@@ -58,7 +58,7 @@ mvn release:perform
 ### Step 5: Promote the release
 1. Open the Nexus UI at https://oss.sonatype.org/ and log in
 2. Under *Build Promotion*, click on *Staging repositories*
-3. In the list, select the staging repository (´delearnlib-xxxx´), where ´xxxx´ is some number (usually `1001`)
+3. In the list, select the staging repository (`delearnlib-xxxx`), where `xxxx` is some number (usually `1001`)
 4. Click "Close" (you will be prompted for a comment). Closing can take some time. You can refresh regularly, but you will also receive an e-mail notification once the repository is closed.
 5. Once the repository appears with status "closed", select it and click "Release" (you will again be prompted for a comment).
 
