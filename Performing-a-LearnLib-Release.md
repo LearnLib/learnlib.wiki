@@ -1,4 +1,17 @@
+This howto will guide you through the process of creating a release of LearnLib using Maven Release Plugin.
+
 ## Prerequisites
+You need:
+- a Sonatype account (to create one, visit https://issues.sonatype.org/)
+- developer rights for the `net.automatalib` group at [Sonatype OSSRH][1] (contact [Malte Isberner][2] for this purpose)
+- an installed and correctly configured GPG command line client
+- GPG keys and have your public key uploaded to hkp://pool.sks-keyservers.net/ (see [instructions][3])
+
+## Assumptions
+For this howto, we make the following assumptions:
+- you are performing a regular (i.e., non-qualified) release. In case the release is qualified (e.g, `0.9.1-ase2013-tutorial`), please **do not** use the `master` branch, but substitute `master` with some dedicated release branch for this qualifier
+- the current version on the `develop` branch is `1.2.3-SNAPSHOT`, the intended release version is `1.2.3`
+- all changes are commited and pushed
 
 
 ## Process Walkthrough
@@ -54,6 +67,7 @@ Stage your release by executing the following command:
 ```
 mvn release:perform
 ```
+**Note:** It is absolutely necessary that you completely followed through the previous step and pushed your changes to the remote repository, since the `release:perform` will fetch the created tag from the remote repository.
 
 ### Step 5: Promote the release
 1. Open the Nexus UI at https://oss.sonatype.org/ and log in
@@ -63,3 +77,7 @@ mvn release:perform
 5. Once the repository appears with status "closed", select it and click "Release" (you will again be prompted for a comment).
 
 If everything went well, the artifacts should be synced to Maven Central within the next two hours.
+
+[1]: https://oss.sonatype.org/
+[2]: https://github.com/misberner
+[3]: https://docs.sonatype.org/display/Repository/How+To+Generate+PGP+Signatures+With+Maven
