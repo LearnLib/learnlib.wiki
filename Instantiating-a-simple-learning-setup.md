@@ -1,31 +1,27 @@
-On this page the creating of a simple learning setup will be discussed. Although this concrete example will discuss an example learning a Mealy Machine, the overall structure remains the same when dealing with other types of automata, such as DFAs.
+On this page the creation of a simple learning setup will be discussed. Although this concrete example will discuss an example learning a Mealy Machine, the overall structure remains the same when dealing with other types of automata, such as DFAs.
 
-For LearnLib to start learning, a target system (System Under Learning, SUL) is needed. Usually this will be an actual system for which behavioral traits are to be collected. For the sake of simplicity and reproducibility this example will consider a preexisting automaton model. The ExampleCoffeeMachine class provides a method that returns an automaton representation of a simulated coffee machine. Using this automaton model the alphabet to be considered can be retrieved and both membership oracles and equivalence oracles can be instantiated:
+For LearnLib to start learning, a target system (System Under Learning, SUL) is needed. Usually this will be an actual system for which behavioral traits are to be collected. For the sake of simplicity and reproducibility this example will consider a preexisting automaton model. The `ExampleCoffeeMachine` class provides a method that returns an automaton representation of a simulated coffee machine. Using this automaton model the alphabet to be considered can be retrieved and both membership oracles and equivalence oracles can be instantiated:
 
 ```java
-
-
-		FastMealy<Symbol, String> fm = ExampleCoffeeMachine.constructMachine();
+		CompactMealy<Symbol, String> fm = ExampleCoffeeMachine.constructMachine();
 		Alphabet<Symbol> alphabet = fm.getInputAlphabet();
 
-		SimulatorOracle<Symbol, Word<String>> simoracle = new SimulatorOracle<>(fm);
-		SimulatorEQOracle<Symbol, Word<String>> eqoracle = new SimulatorEQOracle<>(fm);
+		MealySimulatorOracle<Symbol, String> simoracle = new MealySimulatorOracle<>(fm);
+		MealySimulatorEQOracle<Symbol, String> eqoracle = new MealySimulatorEQOracle<>(fm);
 
-		MembershipOracle<Symbol,Word<String>> cache = new MealyCacheOracle<>(alphabet, null, simoracle);
+		MealyMembershipOracle<Symbol, String> cache = MealyCaches.createCache(alphabet, simoracle);
 ```
 
-The SimulatorOracle and SimulatorEQOracle classes will generate responses in accordance to the provided automaton model. The MealyCacheOracle will filter out repeated (sub-)queries to speed up the learning process.
+The `SimulatorOracle` and `SimulatorEQOracle` classes will generate responses in accordance to the provided automaton model. The `MealyCacheOracle` will filter out repeated (sub-)queries to speed up the learning process.
 
 With the alphabet known and the various oracles being instantiated, the learning algorithm itself can be created:
 
 
 ```java
-
 		MealyDHC<Symbol, String> learner = new MealyDHC<>(alphabet, cache);
-
 ```
 
-Note that MealyDHC implements the LearningAlgorithm interface and can be substituted by any other algorithm capable of creating Mealy Machines. Note that the type variables match those of the example Mealy Machine: inputs are instances of Symbol, outputs are Strings. This means that the learning algorithm will create sequences of Symbol objects as queries and will expect String data as response. Accordingly, the provided alphabet also is specified to contain Symbol objects.
+Note that `MealyDHC` implements the `LearningAlgorithm` interface and can be substituted by any other algorithm capable of creating Mealy Machines. Note that the type variables match those of the example Mealy Machine: inputs are instances of Symbol, outputs are Strings. This means that the learning algorithm will create sequences of Symbol objects as queries and will expect String data as response. Accordingly, the provided alphabet also is specified to contain Symbol objects.
 
 Now things are set up for learning. This is an iterative process, involving following steps:
 
