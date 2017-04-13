@@ -57,7 +57,7 @@ Finally, include dependencies to concrete LearnLib artifacts (see [[List of Lear
     </dependency>
     <!-- Example: Guava dependency -->
     <dependency>
-        <groupId>com.google.guava</dependency>
+        <groupId>com.google.guava</groupId>
         <artifactId>guava</artifactId>
     </dependency>
     <!-- ... more other dependencies ... -->
