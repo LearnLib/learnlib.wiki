@@ -6,7 +6,6 @@ Welcome to the LearnLib Wiki! Here you will find information on the *technical* 
 * [[Using Development Versions]]
 
 ### Getting Started
-* [[List of LearnLib Artifacts]]
 * [[Structure of LearnLib interfaces]]
 * [[Instantiating a Simple Learning Setup]]
 
@@ -14,4 +13,5 @@ Welcome to the LearnLib Wiki! Here you will find information on the *technical* 
 * [[Dealing with Wildcards]]
 
 ### For Contributors
+* [[Branching Model]]
 * [[Performing a LearnLib Release]]
