@@ -3,6 +3,7 @@ Welcome to the LearnLib Wiki! Here you will find information on the *technical* 
 ### Setting up LearnLib
 * [[Setting Up a New Maven Project]]
 * [[Including LearnLib in Your Maven Build]]
+* [[List of LearnLib Artifacts]]
 * [[Using Development Versions]]
 
 ### Getting Started
