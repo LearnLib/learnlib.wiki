@@ -8,7 +8,7 @@ Start up Eclipse and select your desired workspace. Then, click **File > New > O
 
 In the next dialog, you have the option of selecting an archetype catalog. The default is "All catalogs", which is fine for us. LearnLib archetypes are deployed to the central Maven repository, and should thus be available on all systems.
 
-In the filter box, enter "learnlib" so we do not have to search through the whole list. You will see some archetype artifacts from the group `de.learnlib.archetypes`, most likely `core`, `complete`, `typical`. Click on an item to read its description. By default, only the most recent versions of archetypes are shown; if you want to use an older version, uncheck the respective box.
+In the filter box, enter "learnlib" so we do not have to search through the whole list. You will see some archetype artifacts from the group `de.learnlib.archetypes`, most likely `basic` or `complete`. Click on an item to read its description. By default, only the most recent versions of archetypes are shown; if you want to use an older version, uncheck the respective box.
 
 Note: If you cannot see the archetypes, then follow the fix explained [here](http://stackoverflow.com/questions/15506043/create-a-maven-project-in-eclipse-complains-could-not-resolve-archetype).
 
