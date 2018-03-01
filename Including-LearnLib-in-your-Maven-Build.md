@@ -44,12 +44,13 @@ Finally, include dependencies to concrete LearnLib artifacts (see [[List of Lear
 ```xml
 <dependencies>
     <!-- ... other dependencies ... -->
-    <!-- LearnLib Core dependency -->
+    <!-- LearnLib core dependencies -->
     <dependency>
         <groupId>de.learnlib</groupId>
         <artifactId>learnlib-api</artifactId>
         <!-- Note: no version specification required! -->
     </dependency>
+    ...
     <!-- Example: AutomataLib Core dependency -->
     <dependency>
         <groupId>net.automatalib</groupId>
