@@ -47,7 +47,7 @@ Finally, include dependencies to concrete LearnLib artifacts (see [[List of Lear
     <!-- LearnLib Core dependency -->
     <dependency>
         <groupId>de.learnlib</groupId>
-        <artifactId>learnlib-core</artifactId>
+        <artifactId>learnlib-api</artifactId>
         <!-- Note: no version specification required! -->
     </dependency>
     <!-- Example: AutomataLib Core dependency -->
