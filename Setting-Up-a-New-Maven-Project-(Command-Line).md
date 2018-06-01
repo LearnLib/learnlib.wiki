@@ -8,7 +8,7 @@ We assume that you have a sufficiently recent version of Maven 3 installed, and 
 To create a new Maven project from an archetype using typical LearnLib dependencies, simply enter the following command in your shell:
 
 ```sh
-mvn archetype:generate -DarchetypeGroupId=de.learnlib.archetypes -DarchetypeArtifactId=basic
+mvn archetype:generate -DarchetypeGroupId=de.learnlib.archetypes -DarchetypeArtifactId=complete
 ```
 
 This will start the interactive process of generating a new project. You will be prompted for the following information:
@@ -24,13 +24,13 @@ Define value for property 'groupId': : org.example.learnlib
 Define value for property 'artifactId': : my-project
 Define value for property 'version':  1.0-SNAPSHOT: : 
 Define value for property 'package':  org.example.learnlib: : 
-[INFO] Using property: learnlibVersion = 0.9-SNAPSHOT
+[INFO] Using property: learnlibVersion = 0.13.1
 Confirm properties configuration:
 groupId: org.example
 artifactId: my-project
 version: 1.0-SNAPSHOT
 package: org.example
-learnlibVersion: 0.9-SNAPSHOT
+learnlibVersion: 0.13.1
  Y: : 
 ```
 You will notice the `INFO` message about the property `learnlibVersion`. This controls which version of LearnLib will be used for your project. If you want to change this version (which is not recommended, as the archetypes are only guaranteed to work properly with the respective version of LearnLib they are shipped with), enter `N` now. You will have to re-enter the information, but in addition will be given the opportunity to also specify the `learnlibVersion` property. If the displayed settings finally are correct, just hit enter in the `Y: : ` prompt. 
@@ -40,16 +40,16 @@ Define value for property 'groupId': : org.example
 Define value for property 'artifactId': : my-project
 Define value for property 'version':  1.0-SNAPSHOT: : 
 Define value for property 'package':  org.example: : 
-Define value for property 'learnlibVersion':  0.9-SNAPSHOT: : 
+Define value for property 'learnlibVersion':  0.13.1: : 
 Confirm properties configuration:
 groupId: org.example
 artifactId: my-project
 version: 1.0-SNAPSHOT
 package: org.example
-learnlibVersion: 0.9-SNAPSHOT
+learnlibVersion: 0.13.1
  Y: : 
 [INFO] ----------------------------------------------------------------------------
-[INFO] Using following parameters for creating project from Archetype: typical:0.9-SNAPSHOT
+[INFO] Using following parameters for creating project from Archetype: complete:0.13.1
 [INFO] ----------------------------------------------------------------------------
 [INFO] Parameter: groupId, Value: org.example
 [INFO] Parameter: artifactId, Value: my-project
@@ -59,7 +59,7 @@ learnlibVersion: 0.9-SNAPSHOT
 [INFO] Parameter: package, Value: org.example
 [INFO] Parameter: version, Value: 1.0-SNAPSHOT
 [INFO] Parameter: groupId, Value: org.example
-[INFO] Parameter: learnlibVersion, Value: 0.9-SNAPSHOT
+[INFO] Parameter: learnlibVersion, Value: 0.13.1
 [INFO] Parameter: artifactId, Value: my-project
 [INFO] project created from Archetype in dir: .../my-projectt
 ```
@@ -74,12 +74,12 @@ The archetype plugin can also be used in non-interactive mode, specifying all re
 mvn archetype:generate \
     -DinteractiveMode=false \    # non-interactive mode
     -DarchetypeGroupId=de.learnlib.archetypes \
-    -DarchetypeArtifactId=basic \
-    -DarchetypeVersion=0.9-SNAPSHOT \    # optional
+    -DarchetypeArtifactId=complete \
+    -DarchetypeVersion=0.13.1 \    # optional
     -DgroupId=org.example \
     -DartifactId=my-project \
     -Dversion=1.0-SNAPSHOT \    # optional
-    -DlearnlibVersion=0.9-SNAPSHOT    # optional
+    -DlearnlibVersion=0.13.1    # optional
 ```
 
-In this example, we used the `basic` archetype. See the [[List of LearnLib Artifacts]] page for an overview of other archetypes.
+In this example, we used the `complete` archetype. See the [[List of LearnLib Artifacts]] page for an overview of other archetypes.
