@@ -61,13 +61,16 @@ This page gives a short overview of the current Maven artifacts of LearnLib. It 
         deployed for this module.
     
   * **learnlib-oracles-parent**: Parent module for oracles and oracle-related modules
+    * **learnlib-emptiness-oracles**: A collection of emptiness oracles
+    * **learnlib-equivalence-oracles**: A collection of equivalence oracles
     * **learnlib-filters-parent**: Parent module for components that can be inserted in a chain of oracles
       * **learnlib-cache**: Caches to avoid posing duplicate membership queries
       * **learnlib-reuse**: Reuse Tree for (intelligently) caching membership queries
       * **learnlib-statistics**: Filters for collecting statistical data
     * **learnlib-membership-oracles**: A collection of membership oracles
-    * **learnlib-equivalence-oracles**: A collection of equivalence oracles
     * **learnlib-parallelism**: Support for parallelizing membership queries
+    * **learnlib-property-oracles**: A collection of property oracles
   * **learnlib-test-support-parent**: Functionality to ease writing test cases for LearnLib
     * **learnlib-learning-examples**: Example learning setups, to be used for integration testing
     * **learnlib-learner-it-support**: Support classes for easily writing integration test cases for learning algorithms
+    * **learnlib-test-support**: Support classes for easily writing unit tests for various components of LearnLib
