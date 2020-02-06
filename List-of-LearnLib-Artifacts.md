@@ -35,7 +35,9 @@ This page gives a short overview of the current Maven artifacts of LearnLib. It 
         A utility parent, that defines certain plugin executions for the build process. May be used to define
         dependencies on the "build-tools" artifact without introducing cyclic dependencies with the general parent.
     
-  * **learnlib-build-tools**: Tools and resources required for building LearnLib
+  * **learnlib-build-tools-parent**: Tools and resources required for building LearnLib
+    * **learnlib-annotation-processor**: Annotations and processors for the LearnLib build process
+    * **learnlib-build-config**: Configs and other resources required for building LearnLib
   * **learnlib-commons-parent**: Parent module for common LearnLib utilities
     * **learnlib-acex**: An abstract counterexample analysis framework
     * **learnlib-counterexamples**: A collection of standard algorithms for handling counterexamples in automata learning
@@ -55,11 +57,6 @@ This page gives a short overview of the current Maven artifacts of LearnLib. It 
     * **learnlib-drivers-basic**: Basic Test Driver Generation Support
     * **learnlib-mapper**: Translation utilities for mapping abstract hypothesis symbols to concrete SUL symbols
     * **learnlib-drivers-simulator**: Utilities for simulating SULs
-  * **learnlib-examples**: 
-        A collection of various small example applications that illustrate several use cases of LearnLib.
-        *Note:* This artifact is not intended as a library, but only exists for educational purposes. No artifacts are
-        deployed for this module.
-    
   * **learnlib-oracles-parent**: Parent module for oracles and oracle-related modules
     * **learnlib-emptiness-oracles**: A collection of emptiness oracles
     * **learnlib-equivalence-oracles**: A collection of equivalence oracles
