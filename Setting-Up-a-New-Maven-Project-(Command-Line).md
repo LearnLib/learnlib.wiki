@@ -9,9 +9,9 @@ To create a new Maven project from an archetype using typical LearnLib dependenc
 
 ```sh
 mvn archetype:generate \
--DarchetypeGroupId=de.learnlib.archetypes \
--DarchetypeArtifactId=complete \
--DarchetypeVersion=<learnlib.version> 
+    -DarchetypeGroupId=de.learnlib.archetypes \
+    -DarchetypeArtifactId=complete \
+    -DarchetypeVersion=<learnlib.version> 
 ```
 
 This will start the interactive process of generating a new project. You will be prompted for the following information:
