@@ -8,7 +8,10 @@ We assume that you have a sufficiently recent version of Maven 3 installed, and 
 To create a new Maven project from an archetype using typical LearnLib dependencies, simply enter the following command in your shell:
 
 ```sh
-mvn archetype:generate -DarchetypeGroupId=de.learnlib.archetypes -DarchetypeArtifactId=complete
+mvn archetype:generate \
+-DarchetypeGroupId=de.learnlib.archetypes \
+-DarchetypeArtifactId=complete \
+-DarchetypeVersion=<learnlib.version> 
 ```
 
 This will start the interactive process of generating a new project. You will be prompted for the following information:
@@ -75,7 +78,7 @@ mvn archetype:generate \
     -DinteractiveMode=false \    # non-interactive mode
     -DarchetypeGroupId=de.learnlib.archetypes \
     -DarchetypeArtifactId=complete \
-    -DarchetypeVersion=0.13.1 \    # optional
+    -DarchetypeVersion=<learnlib.version> \
     -DgroupId=org.example \
     -DartifactId=my-project \
     -Dversion=1.0-SNAPSHOT \    # optional
