@@ -2,13 +2,12 @@ Welcome to the LearnLib Wiki! Here you will find information on the *technical* 
 
 ### Setting up LearnLib
 * [[Setting Up a New Maven Project]]
-* [[Including LearnLib in Your Maven Build]]
 * [[List of LearnLib Artifacts]]
 * [[Using Development Versions]]
 
 ### Getting Started
-* [[Structure of LearnLib interfaces]]
 * [[Instantiating a Simple Learning Setup]]
+* [[Structure of LearnLib interfaces]]
 
 ### Advanced Topics
 * [[Dealing with Wildcards]]
