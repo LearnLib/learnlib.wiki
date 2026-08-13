@@ -8,6 +8,7 @@ Welcome to the LearnLib Wiki! Here you will find information on the *technical* 
 ### Getting Started
 * [[Instantiating a Simple Learning Setup]]
 * [[Structure of LearnLib interfaces]]
+* [[Using LearnLib directly from the command‐line]]
 
 ### Advanced Topics
 * [[Dealing with Wildcards]]
